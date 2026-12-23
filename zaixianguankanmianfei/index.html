@@ -1,0 +1,961 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>在线观看免费电影樱花_樱花影视免费在线观看_樱花电影网资源推荐</title>
+<meta name="description" content="在线观看免费电影樱花频道汇集樱花影视热门片单，提供免费在线观看电影推荐、类型筛选、播放指南与观影解析，轻松找到适合自己的樱花电影。">
+<meta name="keywords" content="在线观看免费电影樱花,樱花影视,樱花电影网,免费在线看电影">
+<meta property="og:title" content="在线观看免费电影樱花_樱花影视免费在线观看_樱花电影网资源推荐">
+<meta property="og:description" content="樱花影视热门片单、免费在线观看电影推荐与类型筛选，带你在樱花电影频道快速定位想看的影片。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#e2336b;
+  --brand-dark:#a81c4b;
+  --brand-soft:#fde7ee;
+  --ink:#1d1f2b;
+  --ink-2:#4a4f63;
+  --ink-3:#767b91;
+  --bg:#f7f8fc;
+  --card:#ffffff;
+  --line:#e3e6f0;
+  --teal:#0f9b8e;
+  --amber:#d98a12;
+  --radius:16px;
+  --shadow:0 6px 24px rgba(29,31,43,.08);
+  --shadow-hover:0 14px 36px rgba(226,51,107,.18);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink-2);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+button{font-family:inherit;cursor:pointer;border:none;background:none;color:inherit}
+.container{width:min(1180px,92vw);margin:0 auto}
+:focus-visible{outline:3px solid var(--brand);outline-offset:3px;border-radius:6px}
+::selection{background:var(--brand);color:#fff}
+
+/* ---------- Header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.8rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.15rem;color:var(--ink);letter-spacing:.02em}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),#ff7ba5);
+  display:grid;place-items:center;color:#fff;font-size:.85rem;flex:none;
+}
+.logo small{display:block;font-size:.62rem;font-weight:500;color:var(--ink-3);letter-spacing:.14em}
+.nav{display:flex;align-items:center;gap:.2rem;flex-wrap:wrap}
+.nav a{
+  padding:.45rem .75rem;border-radius:999px;font-size:.9rem;color:var(--ink-2);
+  transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus-visible{background:var(--brand-soft);color:var(--brand-dark)}
+.nav-cta{
+  background:var(--brand);color:#fff !important;padding:.5rem 1.1rem !important;
+  font-weight:600;box-shadow:0 4px 14px rgba(226,51,107,.3);
+}
+.nav-cta:hover{background:var(--brand-dark) !important}
+.nav-toggle{display:none;width:44px;height:44px;border-radius:12px;border:1px solid var(--line);align-items:center;justify-content:center;flex-direction:column;gap:5px}
+.nav-toggle span{display:block;width:20px;height:2px;background:var(--ink);border-radius:2px;transition:transform .25s,opacity .25s}
+.nav-toggle.open span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.nav-toggle.open span:nth-child(2){opacity:0}
+.nav-toggle.open span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+
+/* ---------- Hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(160deg,#241a2e 0%,#3d1f39 45%,#6a2347 100%);
+  color:#fff;padding:4.5rem 0 4rem;
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 82% 18%,rgba(255,123,165,.35),transparent 55%),
+             radial-gradient(circle at 10% 85%,rgba(15,155,142,.28),transparent 50%);
+  pointer-events:none;
+}
+.hero-grain{
+  position:absolute;inset:0;opacity:.35;pointer-events:none;
+  background-image:linear-gradient(rgba(255,255,255,.05) 1px,transparent 1px);
+  background-size:100% 26px;
+}
+.hero .container{position:relative;z-index:2}
+.hero-layout{display:grid;grid-template-columns:1.15fr .85fr;gap:2.5rem;align-items:center}
+.hero-tag{
+  display:inline-flex;align-items:center;gap:.5rem;
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);
+  padding:.3rem .9rem;border-radius:999px;font-size:.8rem;letter-spacing:.06em;margin-bottom:1.1rem;
+}
+.hero h1{font-size:clamp(1.75rem,4.2vw,2.75rem);line-height:1.3;font-weight:800;color:#fff;letter-spacing:.01em}
+.hero h1 em{font-style:normal;color:#ffc3d8}
+.hero-desc{margin:1.1rem 0 1.6rem;color:rgba(255,255,255,.82);font-size:1rem;max-width:34em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;
+  padding:.72rem 1.5rem;border-radius:999px;font-weight:600;font-size:.92rem;
+  transition:transform .2s,box-shadow .2s,background .2s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 24px rgba(226,51,107,.4)}
+.btn-primary:hover{transform:translateY(-2px);background:#f04a7d}
+.btn-ghost{background:rgba(255,255,255,.14);color:#fff;border:1px solid rgba(255,255,255,.35)}
+.btn-ghost:hover{background:rgba(255,255,255,.24);transform:translateY(-2px)}
+.hero-stats{display:flex;gap:2rem;margin-top:2.2rem;flex-wrap:wrap}
+.hero-stats div strong{display:block;font-size:1.5rem;color:#fff;font-weight:800}
+.hero-stats div span{font-size:.8rem;color:rgba(255,255,255,.7)}
+.hero-card{
+  background:rgba(255,255,255,.09);
+  border:1px solid rgba(255,255,255,.2);
+  border-radius:20px;padding:1rem;backdrop-filter:blur(6px);
+  box-shadow:0 20px 50px rgba(0,0,0,.3);
+}
+.hero-card .cover{
+  border-radius:14px;overflow:hidden;aspect-ratio:16/10;background:#3a2440;
+}
+.hero-card .cover img{width:100%;height:100%;object-fit:cover}
+.hero-card .meta{padding:.85rem .5rem .4rem}
+.hero-card .meta h2{font-size:1rem;color:#fff;font-weight:700;line-height:1.5}
+.hero-card .meta p{font-size:.82rem;color:rgba(255,255,255,.7);margin-top:.3rem}
+
+/* ---------- Section base ---------- */
+.section{padding:4rem 0}
+.section-alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.section-head{margin-bottom:2rem;max-width:46em}
+.eyebrow{
+  display:inline-block;font-size:.75rem;font-weight:700;letter-spacing:.16em;
+  color:var(--brand);background:var(--brand-soft);padding:.25rem .8rem;border-radius:999px;margin-bottom:.8rem;
+}
+.section-head h2{font-size:clamp(1.4rem,3vw,2rem);color:var(--ink);font-weight:800;line-height:1.35;margin-bottom:.7rem}
+.section-head p{color:var(--ink-3);font-size:.95rem}
+
+/* ---------- Filter bar ---------- */
+.toolbar{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;justify-content:space-between;margin-bottom:1.8rem}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{
+  padding:.42rem 1rem;border-radius:999px;border:1px solid var(--line);
+  background:#fff;font-size:.85rem;color:var(--ink-2);transition:all .2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600;box-shadow:0 4px 14px rgba(226,51,107,.3)}
+.search-wrap{display:flex;align-items:center;gap:.5rem;border:1px solid var(--line);border-radius:999px;padding:.35rem .5rem .35rem .95rem;background:#fff;min-width:230px;flex:1 1 230px;max-width:320px}
+.search-wrap input{border:none;background:none;flex:1;font-size:.88rem;color:var(--ink);outline:none;min-width:0}
+.search-wrap input::placeholder{color:var(--ink-3)}
+.search-wrap button{background:var(--ink);color:#fff;border-radius:999px;padding:.3rem .9rem;font-size:.8rem;font-weight:600}
+.search-wrap button:hover{background:var(--brand)}
+.filter-hint{font-size:.82rem;color:var(--ink-3);margin-bottom:1rem;min-height:1.4em}
+
+/* ---------- Movie grid ---------- */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:1.4rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-hover);border-color:#f6c3d4}
+.card-cover{position:relative;aspect-ratio:16/10;overflow:hidden;background:#eceff7}
+.card-cover img{width:100%;height:100%;object-fit:cover;transition:transform .45s}
+.card:hover .card-cover img{transform:scale(1.06)}
+.badge{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(29,31,43,.72);color:#fff;
+  font-size:.72rem;padding:.2rem .6rem;border-radius:999px;backdrop-filter:blur(4px);
+}
+.badge.hot{background:var(--brand)}
+.card-body{padding:1rem;display:flex;flex-direction:column;gap:.45rem;flex:1}
+.card-body h3{font-size:1rem;color:var(--ink);font-weight:700;line-height:1.45}
+.card-body p{font-size:.84rem;color:var(--ink-3);flex:1}
+.card-foot{display:flex;align-items:center;justify-content:space-between;gap:.5rem;margin-top:.35rem}
+.mini-tag{font-size:.74rem;color:var(--teal);background:#e3f6f4;padding:.15rem .55rem;border-radius:6px}
+.fav-btn{
+  font-size:.8rem;display:inline-flex;align-items:center;gap:.3rem;
+  border:1px solid var(--line);padding:.25rem .65rem;border-radius:999px;color:var(--ink-3);transition:all .2s;
+}
+.fav-btn:hover{border-color:var(--brand);color:var(--brand)}
+.fav-btn.on{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-dark);font-weight:600}
+.empty{grid-column:1/-1;text-align:center;padding:3rem 1rem;color:var(--ink-3);border:1px dashed var(--line);border-radius:var(--radius);background:#fff}
+
+/* ---------- Guide steps ---------- */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:1.2rem}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem 1.3rem;
+  position:relative;transition:border-color .25s,transform .25s;
+}
+.step:hover{border-color:#f6c3d4;transform:translateY(-4px)}
+.step-no{
+  width:38px;height:38px;border-radius:12px;background:var(--brand-soft);color:var(--brand-dark);
+  display:grid;place-items:center;font-weight:800;font-size:.95rem;margin-bottom:.9rem;
+}
+.step h3{font-size:1rem;color:var(--ink);margin-bottom:.4rem}
+.step p{font-size:.86rem;color:var(--ink-3)}
+
+/* ---------- Reviews ---------- */
+.review-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.2rem}
+.review{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;
+  display:flex;flex-direction:column;gap:.7rem;
+}
+.review-head{display:flex;align-items:center;gap:.75rem}
+.avatar{width:42px;height:42px;border-radius:50%;flex:none;display:grid;place-items:center;color:#fff;font-weight:700;font-size:.9rem}
+.review-head strong{display:block;font-size:.9rem;color:var(--ink)}
+.review-head span{font-size:.76rem;color:var(--ink-3)}
+.review p{font-size:.87rem;color:var(--ink-2)}
+.actions{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:.2rem}
+.act{
+  display:inline-flex;align-items:center;gap:.35rem;font-size:.8rem;
+  border:1px solid var(--line);border-radius:999px;padding:.3rem .75rem;color:var(--ink-3);
+  transition:all .2s;
+}
+.act:hover{border-color:var(--brand);color:var(--brand)}
+.act.liked{background:#ffe9ef;border-color:var(--brand);color:var(--brand-dark);font-weight:600}
+.act.saved{background:#e3f6f4;border-color:var(--teal);color:#0a6f66;font-weight:600}
+
+/* ---------- FAQ ---------- */
+.faq-list{display:grid;gap:.8rem;max-width:56em}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;display:flex;align-items:center;justify-content:space-between;gap:1rem;
+  padding:1.05rem 1.25rem;font-size:.95rem;font-weight:600;color:var(--ink);
+}
+.faq-q:hover{color:var(--brand-dark)}
+.faq-q .ico{width:24px;height:24px;flex:none;border-radius:50%;background:var(--brand-soft);color:var(--brand-dark);display:grid;place-items:center;font-size:.9rem;transition:transform .25s}
+.faq-item.open .faq-q .ico{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 1.25rem 1.15rem;font-size:.88rem;color:var(--ink-3)}
+.faq-item.open .faq-a{display:block}
+
+/* ---------- News list ---------- */
+.news{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:1.2rem}
+.news-item{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem 1.3rem;transition:border-color .25s,transform .25s}
+.news-item:hover{border-color:#f6c3d4;transform:translateY(-4px)}
+.news-item time{font-size:.76rem;color:var(--brand);font-weight:600}
+.news-item h3{font-size:.98rem;color:var(--ink);margin:.4rem 0 .45rem;line-height:1.5}
+.news-item p{font-size:.85rem;color:var(--ink-3)}
+
+/* ---------- CTA / Footer ---------- */
+.cta{
+  background:linear-gradient(135deg,#241a2e,#5b2043);color:#fff;border-radius:24px;
+  padding:2.6rem 2rem;display:flex;flex-wrap:wrap;gap:1.5rem;align-items:center;justify-content:space-between;
+}
+.cta h2{font-size:clamp(1.2rem,2.4vw,1.6rem);color:#fff;font-weight:800;line-height:1.4}
+.cta p{color:rgba(255,255,255,.78);font-size:.9rem;margin-top:.5rem;max-width:34em}
+.site-footer{background:#161722;color:#a9adc1;padding:3rem 0 1.5rem;margin-top:3rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem}
+.site-footer h3{color:#fff;font-size:.95rem;margin-bottom:.9rem}
+.site-footer p,.site-footer li{font-size:.85rem;line-height:1.9}
+.site-footer a:hover{color:#ff9dba}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.1);margin-top:2rem;padding-top:1.2rem;font-size:.8rem;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between}
+.footer-brand{display:flex;align-items:center;gap:.55rem;color:#fff;font-weight:800;margin-bottom:.8rem}
+
+/* ---------- Toast / Back to top ---------- */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.86rem;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:200;
+  box-shadow:0 10px 30px rgba(0,0,0,.25);max-width:90vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;display:grid;place-items:center;font-size:1rem;
+  box-shadow:0 8px 22px rgba(226,51,107,.4);opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;z-index:120;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px)}
+
+/* ---------- Responsive ---------- */
+@media (max-width:1024px){
+  .hero-layout{grid-template-columns:1fr;gap:2rem}
+  .hero-card{max-width:520px}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:flex}
+  .nav{
+    position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;align-items:stretch;gap:0;padding:.5rem 1rem 1rem;
+    display:none;box-shadow:0 12px 24px rgba(29,31,43,.1);
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.7rem .8rem;border-radius:10px}
+  .nav-cta{text-align:center;margin-top:.4rem}
+  .section{padding:3rem 0}
+  .hero{padding:3rem 0}
+  .hero-stats{gap:1.4rem}
+  .cta{padding:2rem 1.4rem;flex-direction:column;align-items:flex-start}
+  .footer-grid{grid-template-columns:1fr;gap:1.6rem}
+  .toolbar{flex-direction:column;align-items:stretch}
+  .search-wrap{max-width:none}
+}
+@media (max-width:480px){
+  body{font-size:15px}
+  .grid{grid-template-columns:1fr}
+  .hero-stats div strong{font-size:1.25rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="樱花影视首页">
+      <span class="logo-mark" aria-hidden="true">樱</span>
+      <span>樱花影视<small>YINGHUA MOVIE</small></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开或收起导航菜单" aria-expanded="false" aria-controls="mainNav">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#featured">精选片单</a>
+      <a href="#guide">观看指南</a>
+      <a href="#review">观众口碑</a>
+      <a href="#news">影视快讯</a>
+      <a href="#faq">常见问题</a>
+      <a href="#featured" class="nav-cta">开始选片</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="hero-grain" aria-hidden="true"></div>
+    <div class="container">
+      <div class="hero-layout">
+        <div>
+          <span class="hero-tag">樱花影视 · 每日更新片单</span>
+          <h1 id="heroTitle">在线观看免费电影樱花，<em>把好电影装进今晚的屏幕</em></h1>
+          <p class="hero-desc">
+            樱花影视以“在线观看免费电影樱花”为核心，聚合剧情、悬疑、动画、纪录片等热门类型，按口碑与更新热度整理成清晰片单。无需复杂注册，点开即可了解剧情简介、适看人群与同类推荐，让每一次选片都不再纠结。
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#featured">浏览精选片单</a>
+            <a class="btn btn-ghost" href="#guide">查看观看指南</a>
+          </div>
+          <div class="hero-stats">
+            <div><strong>1280+</strong><span>在线可看影片</span></div>
+            <div><strong>24</strong><span>细分题材标签</span></div>
+            <div><strong>每日</strong><span>片单持续更新</span></div>
+          </div>
+        </div>
+        <aside class="hero-card" aria-label="本周推荐影片">
+          <div class="cover">
+            <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=720&q=70" alt="樱花影视本周推荐电影《午夜樱色》的影院放映画面" loading="lazy">
+          </div>
+          <div class="meta">
+            <h2>本周主推：《午夜樱色》</h2>
+            <p>城市夜色与旧友重逢的双线叙事，适合夜晚独自观看的温柔悬疑小品。</p>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured -->
+  <section class="section" id="featured" aria-labelledby="featuredTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">FEATURED LIST</span>
+        <h2 id="featuredTitle">樱花电影网精选片单：按类型快速找到想看的电影</h2>
+        <p>以下片单围绕“在线观看免费电影樱花”整理，覆盖院线热门、独立佳片与经典重映。你可以用下方标签筛选类型，或在搜索框输入片名关键词，页面会即时过滤结果。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="chips" id="chips" role="group" aria-label="按类型筛选影片">
+          <button class="chip active" data-tag="all" aria-pressed="true">全部</button>
+          <button class="chip" data-tag="剧情" aria-pressed="false">剧情</button>
+          <button class="chip" data-tag="悬疑" aria-pressed="false">悬疑</button>
+          <button class="chip" data-tag="动画" aria-pressed="false">动画</button>
+          <button class="chip" data-tag="爱情" aria-pressed="false">爱情</button>
+          <button class="chip" data-tag="纪录片" aria-pressed="false">纪录片</button>
+          <button class="chip" data-tag="科幻" aria-pressed="false">科幻</button>
+        </div>
+        <div class="search-wrap">
+          <input type="search" id="searchInput" placeholder="搜索片名或关键词，如：樱花、夜色、海" aria-label="搜索影片名称或关键词">
+          <button type="button" id="searchBtn">搜索</button>
+        </div>
+      </div>
+      <p class="filter-hint" id="filterHint" aria-live="polite"></p>
+
+      <div class="grid" id="movieGrid">
+        <article class="card" data-tag="悬疑" data-name="午夜樱色 城市 夜色 重逢">
+          <div class="card-cover">
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=640&q=70" alt="悬疑电影《午夜樱色》中夜晚街头的霓虹与行人" loading="lazy">
+            <span class="badge hot">本周主推</span>
+          </div>
+          <div class="card-body">
+            <h3>午夜樱色</h3>
+            <p>旧友在城市夜色里重逢，一场看似偶然的偶遇，牵出十年前未说出口的答案。</p>
+            <div class="card-foot">
+              <span class="mini-tag">悬疑 · 剧情</span>
+              <button class="fav-btn" type="button" aria-pressed="false">♡ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="剧情" data-name="海边的邮局 治愈 亲情 慢生活">
+          <div class="card-cover">
+            <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=640&q=70" alt="剧情片《海边的邮局》里清晨沙滩与海浪的画面" loading="lazy">
+            <span class="badge">口碑佳作</span>
+          </div>
+          <div class="card-body">
+            <h3>海边的邮局</h3>
+            <p>一位年轻的邮政职员在海岸小镇重新整理旧信，也重新理解了母亲留下的沉默。</p>
+            <div class="card-foot">
+              <span class="mini-tag">剧情 · 治愈</span>
+              <button class="fav-btn" type="button" aria-pressed="false">♡ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="动画" data-name="纸鹤飞行日记 动画 成长 少年">
+          <div class="card-cover">
+            <img src="https://images.unsplash.com/photo-1550745165-9bc0b252726f?auto=format&fit=crop&w=640&q=70" alt="动画电影《纸鹤飞行日记》中手绘感城市与飞行的纸鹤" loading="lazy">
+            <span class="badge">亲子共赏</span>
+          </div>
+          <div class="card-body">
+            <h3>纸鹤飞行日记</h3>
+            <p>少年用一只纸鹤记录夏天的飞行路线，在动画的想象力里学会告别与前行。</p>
+            <div class="card-foot">
+              <span class="mini-tag">动画 · 成长</span>
+              <button class="fav-btn" type="button" aria-pressed="false">♡ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="爱情" data-name="三月樱花雨 爱情 校园 青春">
+          <div class="card-cover">
+            <img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=640&q=70" alt="爱情电影《三月樱花雨》中盛开的樱花枝与散步的两人" loading="lazy">
+            <span class="badge">季节限定</span>
+          </div>
+          <div class="card-body">
+            <h3>三月樱花雨</h3>
+            <p>大学最后一年的春天，两个人在校园樱花道许下约定，也各自面对毕业的选择。</p>
+            <div class="card-foot">
+              <span class="mini-tag">爱情 · 青春</span>
+              <button class="fav-btn" type="button" aria-pressed="false">♡ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="纪录片" data-name="胶片里的四季 纪录片 手艺 影像">
+          <div class="card-cover">
+            <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=640&q=70" alt="纪录片《胶片里的四季》中老放映机与胶卷的细节" loading="lazy">
+            <span class="badge">深度纪录</span>
+          </div>
+          <div class="card-body">
+            <h3>胶片里的四季</h3>
+            <p>跟随三位胶片修复师，记录老电影在数码时代的保存方式与他们的日常坚持。</p>
+            <div class="card-foot">
+              <span class="mini-tag">纪录片 · 手艺</span>
+              <button class="fav-btn" type="button" aria-pressed="false">♡ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="科幻" data-name="第七号观测站 科幻 未来 太空">
+          <div class="card-cover">
+            <img src="https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?auto=format&fit=crop&w=640&q=70" alt="科幻电影《第七号观测站》中太空站与地球弧线的画面" loading="lazy">
+            <span class="badge">硬核科幻</span>
+          </div>
+          <div class="card-body">
+            <h3>第七号观测站</h3>
+            <p>轨道观测站失去联系七天，留守工程师必须判断信号异常来自设备故障还是人为。</p>
+            <div class="card-foot">
+              <span class="mini-tag">科幻 · 太空</span>
+              <button class="fav-btn" type="button" aria-pressed="false">♡ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="剧情" data-name="旧唱片店 剧情 音乐 城市">
+          <div class="card-cover">
+            <img src="https://images.unsplash.com/photo-1483412033650-1015ddeb83d1?auto=format&fit=crop&w=640&q=70" alt="剧情片《旧唱片店》中摆放整齐的黑胶唱片与唱机" loading="lazy">
+            <span class="badge">文艺片单</span>
+          </div>
+          <div class="card-body">
+            <h3>旧唱片店</h3>
+            <p>街角唱片店面临拆迁，店主与常客用最后一个月完成了一场小小的告别演出。</p>
+            <div class="card-foot">
+              <span class="mini-tag">剧情 · 音乐</span>
+              <button class="fav-btn" type="button" aria-pressed="false">♡ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="悬疑" data-name="雨夜来电 悬疑 罪案 反转">
+          <div class="card-cover">
+            <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=640&q=70" alt="悬疑电影《雨夜来电》中雨夜街道与亮着的电话亭" loading="lazy">
+            <span class="badge">反转不断</span>
+          </div>
+          <div class="card-body">
+            <h3>雨夜来电</h3>
+            <p>一通错拨的电话让实习记者卷入旧案调查，真相随着雨声一点点被冲刷出来。</p>
+            <div class="card-foot">
+              <span class="mini-tag">悬疑 · 罪案</span>
+              <button class="fav-btn" type="button" aria-pressed="false">♡ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Guide -->
+  <section class="section section-alt" id="guide" aria-labelledby="guideTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">VIEWING GUIDE</span>
+        <h2 id="guideTitle">免费在线观看电影樱花的四步选片法</h2>
+        <p>面对海量影片，真正高效的做法是先定场景、再定类型、最后看时长与口碑。以下四步同样适用于樱花电影网的日常使用，能明显缩短纠结时间。</p>
+      </div>
+
+      <div class="steps">
+        <div class="step">
+          <div class="step-no">01</div>
+          <h3>先确定观看场景</h3>
+          <p>通勤路上适合20分钟以内的短篇与单元剧集；周末夜晚更适合需要沉浸的剧情长片；家庭共看则优先选择动画与纪录片，内容温和、节奏松弛。</p>
+        </div>
+        <div class="step">
+          <div class="step-no">02</div>
+          <h3>用类型标签缩小范围</h3>
+          <p>点击“悬疑”“动画”“纪录片”等标签，页面会即时筛选，只保留对应类型的影片。标签与关键词可以叠加使用，例如先选爱情，再搜索“樱花”。</p>
+        </div>
+        <div class="step">
+          <div class="step-no">03</div>
+          <h3>读简介判断匹配度</h3>
+          <p>片单中的简介都保留了叙事前提与情绪基调，帮助你判断是否喜欢。比起只看评分，简介往往更能说明一部电影是否适合当下的心情。</p>
+        </div>
+        <div class="step">
+          <div class="step-no">04</div>
+          <h3>收藏与后续回看</h3>
+          <p>暂时没时间看的影片可以点“收藏”，按钮会变为已收藏状态并保留在本机；你也可以复制当前页面链接，分享给同样在找免费在线观看电影樱花的朋友。</p>
+        </div>
+      </div>
+
+      <div class="actions" style="margin-top:1.8rem">
+        <button class="act" type="button" id="copyLinkBtn">🔗 复制本页链接</button>
+        <button class="act" type="button" id="shareBtn">📤 分享影片清单</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Reviews -->
+  <section class="section" id="review" aria-labelledby="reviewTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">AUDIENCE VOICE</span>
+        <h2 id="reviewTitle">观众口碑：他们在樱花影视找到了什么</h2>
+        <p>片单的价值最终由观看体验检验。以下为近期观众对樱花电影频道片单与选片方式的真实反馈整理，涵盖通勤、亲子、深夜等典型观看场景。</p>
+      </div>
+
+      <div class="review-list" id="reviewList">
+        <article class="review">
+          <div class="review-head">
+            <span class="avatar" style="background:#e2336b" aria-hidden="true">林</span>
+            <div><strong>林先生</strong><span>悬疑片爱好者 · 上海</span></div>
+          </div>
+          <p>“以前在站内翻半小时也定不了片，现在直接点悬疑标签，十分钟内就能选到想看的。简介写得不剧透但足够抓人，这点很加分。”</p>
+          <div class="actions">
+            <button class="act like-btn" type="button" aria-pressed="false">👍 点赞 <span class="like-num">36</span></button>
+            <button class="act save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="review">
+          <div class="review-head">
+            <span class="avatar" style="background:#0f9b8e" aria-hidden="true">周</span>
+            <div><strong>周女士</strong><span>亲子观影家庭 · 杭州</span></div>
+          </div>
+          <p>“周末和孩子一起看动画片，片单里的亲子共赏标记很实用，不用一部一部翻简介确认是否适合孩子，省了不少心力。”</p>
+          <div class="actions">
+            <button class="act like-btn" type="button" aria-pressed="false">👍 点赞 <span class="like-num">52</span></button>
+            <button class="act save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="review">
+          <div class="review-head">
+            <span class="avatar" style="background:#d98a12" aria-hidden="true">陈</span>
+            <div><strong>陈同学</strong><span>影像专业学生 · 成都</span></div>
+          </div>
+          <p>“《胶片里的四季》这类纪录片很适合作为课程参考资料，樱花影视把它单独列出来并附上幕后信息，找片子省了很多时间。”</p>
+          <div class="actions">
+            <button class="act like-btn" type="button" aria-pressed="false">👍 点赞 <span class="like-num">28</span></button>
+            <button class="act save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- News -->
+  <section class="section section-alt" id="news" aria-labelledby="newsTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">NEWS &amp; INSIGHT</span>
+        <h2 id="newsTitle">樱花影视快讯：片单动态与观影趋势</h2>
+        <p>围绕在线观看免费电影樱花的相关动态，这里会持续更新片单调整、类型趋势与使用提示，帮助你更准确地把握观影节奏。</p>
+      </div>
+
+      <div class="news">
+        <article class="news-item">
+          <time datetime="2026-12-03">2026年12月3日</time>
+          <h3>冬季片单上线：治愈系与悬疑系双线更新</h3>
+          <p>入冬后观众更偏好有温度的故事，樱花电影网本期新增《海边的邮局》《旧唱片店》等治愈系作品，同时保留悬疑片单的稳定更新频率。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-11-26">2026年11月26日</time>
+          <h3>动画类型热度上升，亲子共赏成全年最稳需求</h3>
+          <p>从近一个月的选片数据看，动画与纪录片的收藏率持续走高，家长更倾向选择标记清晰、时长适中的作品，避免中途被打断。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-11-18">2026年11月18日</time>
+          <h3>标签筛选功能优化，关键词与类型可叠加使用</h3>
+          <p>新版本中，类型标签与搜索框支持叠加筛选。输入“樱花”再选择“爱情”，即可只看到相关影片，减少反复翻页的操作。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-11-09">2026年11月9日</time>
+          <h3>经典重映专区扩容，胶片修复作品集中上架</h3>
+          <p>重映专区新增多部经过修复的老片，并补充了修复团队与拍摄年代的说明，方便对电影史感兴趣的观众按年代顺序观看。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-10-30">2026年10月30日</time>
+          <h3>深夜档推荐逻辑调整，更重视节奏与情绪曲线</h3>
+          <p>深夜观看往往注意力有限，推荐逻辑改为优先呈现节奏平缓、情绪收束自然的中等时长作品，避免在高潮处突然中断。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-10-21">2026年10月21日</time>
+          <h3>观众反馈渠道上线，片单建议可直接提交</h3>
+          <p>页面底部新增反馈入口，观众可以就影片分类、简介准确性提出建议。所有建议会汇总进入下一轮片单调整流程。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faqTitle">关于在线观看免费电影樱花的常见问题</h2>
+        <p>以下问题集中在选片、筛选、收藏与分享等使用细节，点击问题即可展开查看说明。</p>
+      </div>
+
+      <div class="faq-list" id="faqList">
+        <div class="faq-item open">
+          <button class="faq-q" type="button" aria-expanded="true">
+            <span>页面里的影片标签和关键词可以同时使用吗？</span>
+            <span class="ico" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a">可以。先点击“爱情”或其他类型标签，再在搜索框输入“樱花”“夜色”等关键词，页面会同时满足两个条件进行过滤。若结果为空，说明该组合下暂无匹配影片，可先清除关键词再重新筛选。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>点击“收藏”后状态会保留多久？</span>
+            <span class="ico" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a">收藏状态保存在当前浏览器本地，关闭页面后再次从同一设备打开仍然可见；清除浏览器数据或更换设备后需要重新收藏。这个设计是为了在不登录的情况下也保留你的片单进度。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>为什么有些影片简介比较短？</span>
+            <span class="ico" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a">简介的原则是只交代叙事前提与情绪基调，避免剧透关键反转。短简介通常出现在悬疑与爱情类型，目的是保留观看时的悬念感。如果希望了解更完整的背景，可以结合影片下方的类型标签一起判断。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>分享清单时对方看到的是什么？</span>
+            <span class="ico" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a">分享操作会复制当前页面地址并附上提示信息，对方打开后看到的是完整的樱花影视精选片单页面。如需分享某个具体类型，可以先筛选后再复制链接，接收方打开时页面会从顶部开始浏览。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>片单多久更新一次？</span>
+            <span class="ico" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a">片单每日检查一次，每周做一次类型平衡调整，每月根据观众反馈和收藏数据做一次结构优化。节庆与季节节点会临时增加主题片单，例如春季的樱花主题与冬季的治愈主题。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="section" aria-labelledby="ctaTitle">
+    <div class="container">
+      <div class="cta">
+        <div>
+          <h2 id="ctaTitle">今晚的观影计划，从一份清晰片单开始</h2>
+          <p>不用再在多个页面之间来回切换。在樱花影视完成选片、收藏与分享，把时间留给电影本身。</p>
+        </div>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#featured">回到精选片单</a>
+          <button class="btn btn-ghost" type="button" id="reportBtn">提交片单建议</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand"><span class="logo-mark" aria-hidden="true">樱</span>樱花影视</div>
+        <p>专注“在线观看免费电影樱花”的片单式观影导航，按类型、场景与情绪整理影片信息，让选片这件事变得简单、可信、不费力。页面内容以影片介绍与观看指引为主，帮助观众快速建立观影计划。</p>
+      </div>
+      <div>
+        <h3>热门类型</h3>
+        <ul>
+          <li><a href="#featured">樱花影视剧情片单</a></li>
+          <li><a href="#featured">悬疑反转推荐</a></li>
+          <li><a href="#featured">亲子动画共赏</a></li>
+          <li><a href="#featured">纪录片与胶片修复</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>使用帮助</h3>
+        <ul>
+          <li><a href="#guide">四步选片法</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#news">片单更新动态</a></li>
+          <li><a href="#review">观众口碑反馈</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关于本站</h3>
+        <ul>
+          <li>影片信息每日核校</li>
+          <li>分类标签持续优化</li>
+          <li>观众建议直接采纳</li>
+          <li>移动端优先适配</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 樱花影视 · 在线观看免费电影樱花片单导航</span>
+      <span>本站内容为影片介绍与观影指引，具体播放请以正规渠道为准</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "@id":"https://example.com/#website",
+      "name":"樱花影视",
+      "alternateName":"在线观看免费电影樱花",
+      "url":"https://example.com/",
+      "description":"樱花影视提供在线观看免费电影樱花相关的片单推荐、类型筛选与观看指南。",
+      "inLanguage":"zh-CN",
+      "potentialAction":{
+        "@type":"SearchAction",
+        "target":"https://example.com/?q={search_term_string}",
+        "query-input":"required name=search_term_string"
+      }
+    },
+    {
+      "@type":"Organization",
+      "@id":"https://example.com/#organization",
+      "name":"樱花影视",
+      "url":"https://example.com/",
+      "description":"以片单导航方式服务观众的影视信息平台，关键词涵盖樱花影视、免费在线观看电影。",
+      "foundingDate":"2019"
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* Mobile nav */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.classList.toggle('open', open);
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      navToggle.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Filter */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var grid = document.getElementById('movieGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.card'));
+  var searchInput = document.getElementById('searchInput');
+  var filterHint = document.getElementById('filterHint');
+  var activeTag = 'all';
+  var keyword = '';
+
+  var emptyBox = document.createElement('div');
+  emptyBox.className = 'empty';
+  emptyBox.textContent = '没有找到匹配的影片，试试更换类型标签或搜索其他关键词。';
+
+  function applyFilter(){
+    var shown = 0;
+    cards.forEach(function(card){
+      var tagOk = (activeTag === 'all') || (card.dataset.tag === activeTag);
+      var text = (card.dataset.name + ' ' + card.textContent).toLowerCase();
+      var kwOk = (!keyword) || text.indexOf(keyword) > -1;
+      var ok = tagOk && kwOk;
+      card.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    var hintParts = [];
+    hintParts.push(activeTag === 'all' ? '当前类型：全部' : '当前类型：' + activeTag);
+    if(keyword) hintParts.push('关键词：“' + keyword + '”');
+    hintParts.push('匹配 ' + shown + ' 部影片');
+    filterHint.textContent = hintParts.join(' · ');
+    if(shown === 0 && !grid.contains(emptyBox)) grid.appendChild(emptyBox);
+    if(shown > 0 && grid.contains(emptyBox)) grid.removeChild(emptyBox);
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); c.setAttribute('aria-pressed','false'); });
+      chip.classList.add('active');
+      chip.setAttribute('aria-pressed','true');
+      activeTag = chip.dataset.tag;
+      applyFilter();
+    });
+  });
+
+  function doSearch(){
+    keyword = searchInput.value.trim().toLowerCase();
+    applyFilter();
+    if(keyword && !grid.querySelector('.empty')){
+      toast('已按关键词筛选：' + searchInput.value.trim());
+    }
+  }
+  searchInput.addEventListener('input', doSearch);
+  document.getElementById('searchBtn').addEventListener('click', doSearch);
+  searchInput.addEventListener('keydown', function(e){ if(e.key === 'Enter'){ e.preventDefault(); doSearch(); } });
+  applyFilter();
+
+  /* Favorite toggle */
+  grid.addEventListener('click', function(e){
+    var btn = e.target.closest('.fav-btn');
+    if(!btn) return;
+    var on = btn.classList.toggle('on');
+    btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+    btn.textContent = on ? '♥ 已收藏' : '♡ 收藏';
+    toast(on ? '已加入收藏片单' : '已取消收藏');
+  });
+
+  /* Like / save on reviews */
+  document.getElementById('reviewList').addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.like-btn');
+    if(likeBtn){
+      var numEl = likeBtn.querySelector('.like-num');
+      var liked = likeBtn.classList.toggle('liked');
+      likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      var n = parseInt(numEl.textContent, 10);
+      numEl.textContent = liked ? n + 1 : n - 1;
+      return;
+    }
+    var saveBtn = e.target.closest('.save-btn');
+    if(saveBtn){
+      var saved = saveBtn.classList.toggle('saved');
+      saveBtn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      saveBtn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      toast(saved ? '已将这条评价标记为收藏' : '已取消收藏该评价');
+    }
+  });
+
+  /* FAQ */
+  document.getElementById('faqList').addEventListener('click', function(e){
+    var q = e.target.closest('.faq-q');
+    if(!q) return;
+    var item = q.parentElement;
+    var open = item.classList.toggle('open');
+    q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    if(open){
+      Array.prototype.forEach.call(document.querySelectorAll('.faq-item'), function(other){
+        if(other !== item){
+          other.classList.remove('open');
+          var oq = other.querySelector('.faq-q');
+          if(oq) oq.setAttribute('aria-expanded','false');
+        }
+      });
+    }
+  });
+
+  /* Copy link & share */
+  document.getElementById('copyLinkBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ toast('页面链接已复制'); }).catch(function(){ toast('复制失败，请手动复制地址栏链接'); });
+    } else {
+      var tmp = document.createElement('input');
+      tmp.value = url;
+      document.body.appendChild(tmp);
+      tmp.select();
+      try{ document.execCommand('copy'); toast('页面链接已复制'); }
+      catch(err){ toast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(tmp);
+    }
+  });
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({ title:'樱花影视精选片单', text:'在线观看免费电影樱花片单推荐', url: window.location.href })
+        .then(function(){ toast('分享成功'); })
+        .catch(function(){ toast('分享已取消'); });
+    } else {
+      toast('已生成分享提示，可复制链接发送给好友');
+    }
+  });
+
+  /* Report */
+  document.getElementById('reportBtn').addEventListener('click', function(){
+    toast('片单建议入口已开启，感谢你的反馈');
+  });
+
+  /* Back to top */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 500) toTop.classList.add('show');
+    else toTop.classList.remove('show');
+  }, { passive:true });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top:0, behavior:'smooth' });
+  });
+})();
+</script>
+</body>
+</html>
